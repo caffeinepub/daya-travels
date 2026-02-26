@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report confirming that the Fleet component replaces all numeric pricing with a 'Contact for Price' WhatsApp link, with high confidence and a reference to Fleet.tsx.",
+  "frontend-file-summaries.txt": "JSON document providing one-to-two sentence summaries of each frontend source file for the Daya Travels self-drive car rental app.",
+  "frontend/index.css": "Tailwind CSS entry file defining OKLCH-based CSS custom properties for light and dark color themes used throughout the app.",
+  "frontend/index.html": "HTML entry point for Daya Travels with full SEO meta tags, Open Graph, Twitter Card, Google Fonts, and JSON-LD structured data for a Ranchi-based car rental business.",
+  "frontend/src/App.tsx": "Root React component that composes Navbar, Hero, Services, Fleet, BookingContact, and Footer into a dark-themed single-page layout.",
+  "frontend/src/components/BookingContact.tsx": "Booking inquiry section with a form that pre-fills and opens a WhatsApp chat, plus four contact info cards for phone, WhatsApp, hours, and location.",
+  "frontend/src/components/Fleet.tsx": "Fleet showcase displaying 15 cars across Hatchback, Sedan, and SUV categories with filter tabs, spec details, and WhatsApp-linked 'Contact for Price' badges replacing all numeric pricing.",
+  "frontend/src/components/Footer.tsx": "Multi-column footer with brand info, quick nav links, fleet categories, contact details, and a caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section for Daya Travels with a background image, logo, tagline, stats, and CTA buttons linking to WhatsApp booking and the fleet section.",
+  "frontend/src/components/Navbar.tsx": "Fixed top navigation bar with smooth-scroll links, a phone CTA button, and a responsive mobile hamburger menu that becomes opaque on scroll.",
+  "frontend/src/components/Services.tsx": "Services section displaying six feature cards (self drive, flexible durations, insurance, home delivery, 24/7 support, clean fleet) in a responsive grid.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an ICP backend actor via React Query, using the current Internet Identity and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider and useInternetIdentity hook for managing DFINITY AuthClient login, logout, and identity state with status tracking.",
+  "frontend/src/index.css": "Global CSS file defining a dark automotive theme with OKLCH CSS variables, Barlow/Barlow Condensed fonts, and utility classes for gradients, card hover effects, and grid patterns.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with Daya Travels brand colors (gold, charcoal, silver), custom fonts, border radii, box shadows, and animations.",
+  "project_state.json": "Tracks project state for the Daya Travels self-drive car rental website, noting that car prices are hidden and replaced with WhatsApp contact links. Records existing features, architectural notes, and versioning metadata."
+}

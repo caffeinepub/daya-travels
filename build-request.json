@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Remove car prices and replace with WhatsApp contact link for pricing",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "In the Fleet component, remove all daily pricing text/values displayed on each car card. Replace each per-car price display with a 'Contact for Price' label or badge that links to WhatsApp (e.g., opens a WhatsApp chat URL) so customers inquire about pricing directly via WhatsApp.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Don't write the prices of car contact for prices on whats aap link"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No numeric pricing (e.g., '₹X/day') is visible anywhere on car cards in the Fleet section.",
+        "Each car card displays a 'Contact for Price' element that, when clicked, opens a WhatsApp chat link (wa.me/... URL).",
+        "The WhatsApp link pre-fills a message referencing the specific car or a general pricing inquiry.",
+        "Existing WhatsApp booking CTAs on car cards remain functional."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not remove the WhatsApp booking CTA buttons already present on car cards — only remove/replace the price display.",
+    "The WhatsApp phone number used must match the existing contact number already in use across the site."
+  ],
+  "nonGoals": [
+    "Adding a new pricing page or table.",
+    "Changing the overall Fleet section layout or car filtering tabs.",
+    "Modifying backend logic."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Root application component assembling Navbar, Hero, Services, Fleet, BookingContact, and Footer in a dark-themed single-page layout for Daya Travels.",
+  "frontend/src/components/Navbar.tsx": "Fixed top navigation bar with Daya Travels logo, brand name, smooth-scroll nav links, click-to-call phone CTA button on desktop, and a collapsible mobile hamburger menu.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with hero background image, logo, h1 brand name, Ranchi tagline, WhatsApp booking CTA, View Fleet CTA, animated scroll indicator, and key stats (15+ cars, 24/7, 5★).",
+  "frontend/src/components/Services.tsx": "Six-card responsive services grid with icons covering self-drive rental, flexible durations, insurance, home delivery, 24/7 support, and clean fleet — all with Ranchi-specific descriptions.",
+  "frontend/src/components/Fleet.tsx": "Vehicle fleet showcase with 15 cars across Hatchback/Sedan/SUV categories, category filter tabs, car cards with image, specs (fuel/seats/transmission), a \"Contact for Price\" WhatsApp link replacing all numeric pricing, and a per-car WhatsApp \"Book Now\" CTA button.",
+  "frontend/src/components/BookingContact.tsx": "Booking inquiry form (name, phone, pickup date, drop date, car type, notes) that opens WhatsApp with pre-filled details, plus four contact info cards (phone, WhatsApp, hours, location) and an instant booking WhatsApp banner.",
+  "frontend/src/components/Footer.tsx": "Multi-column footer with brand info, quick nav links, fleet categories, contact details (phone, WhatsApp, hours, location), copyright, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/index.css": "Global styles with Barlow/Barlow Condensed fonts imported, OKLCH dark automotive color system, hero grid pattern utility, text-gradient-gold utility, card-hover animation, and section-divider utility.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Daya Travels custom color tokens (dt-black, dt-charcoal, dt-gold, dt-silver, etc.), Barlow font families, sharp/card border-radius variants, gold-glow shadow utilities, and fade-in animation.",
+  "frontend/index.html": "HTML entry point for Daya Travels with full SEO meta tags (title, description, keywords targeting \"self drive car rental Ranchi\"), Open Graph, Twitter Card, and JSON-LD AutoRental/LocalBusiness structured data with Ranchi address and offer catalog."
+}

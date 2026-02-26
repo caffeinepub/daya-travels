@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-in-the-fleet-component-remove-all-daily-pricing-text-values-displayed-on-each-car-card-replace-each-per-car-price-display-with-a-contact-for-price-label-or-badge-that-links-to-whatsapp-e-g-opens-a-whatsapp-chat-url-so-customers-inquire-about-pricing-directly-via-whatsapp",
+      "featureTitle": "In the Fleet component, remove all daily pricing text/values displayed on each car card. Replace each per-car price display with a 'Contact for Price' label or badge that links to WhatsApp (e.g., opens a WhatsApp chat URL) so customers inquire about pricing directly via WhatsApp.",
+      "files": [
+        "frontend/src/components/Fleet.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
